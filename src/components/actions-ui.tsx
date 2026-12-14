@@ -187,7 +187,7 @@ export function LanguagePicker({ current }: { current: Locale }) {
       {LOCALES.map((l) => (
         <button key={l} type="button" role="radio" aria-checked={current === l} lang={l}
           className="press t-sub rounded-[9px] py-2 font-semibold"
-          style={current === l ? { background: "var(--card)", boxShadow: "0 1px 3px rgba(0,0,0,.12)" } : { color: "var(--label-2)" }}
+          style={current === l ? { background: "var(--tint)", color: "var(--on-tint)", boxShadow: "0 1px 3px rgba(0,0,0,.12)" } : { color: "var(--label-2)" }}
           onClick={() => start(async () => { await setLanguage(l); router.refresh(); })}>
           {LOCALE_NAMES[l]}
         </button>

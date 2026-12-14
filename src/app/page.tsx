@@ -12,7 +12,7 @@ import type { EventItem } from "@/lib/types";
 export const dynamic = "force-dynamic";
 
 export default async function ThisWeek() {
-  const { t, locale, town } = await getI18n();
+  const { t, locale, town, townChosen } = await getI18n();
   const [{ local, region }, viewer] = await Promise.all([getWeek(town), getViewer()]);
   const mine = await getMyRsvps(viewer.userId, local.map((e) => e.id));
 
@@ -35,6 +35,9 @@ export default async function ThisWeek() {
         }
       >
         <TownPicker town={town} />
+        {!townChosen && (
+          <p className="t-foot mt-2" style={{ color: "var(--label-2)" }}>{fmt(t.week.townHint, { town: t.towns[town] })}</p>
+        )}
       </PageHeader>
 
       <div className="mx-auto max-w-xl space-y-6 px-4">

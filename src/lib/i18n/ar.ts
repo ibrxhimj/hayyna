@@ -29,6 +29,7 @@ const ar: Dict = {
     today: "اليوم",
     tomorrow: "غدا",
     official: "رسمي",
+    townHint: "نعرض {town}. تقيم في مكان آخر؟ اضغط على المدينة بالأعلى لتغييرها.",
   },
   clubs: {
     title: "الأندية",

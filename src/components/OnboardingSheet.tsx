@@ -55,7 +55,7 @@ export default function OnboardingSheet({ open, onClose }: { open: boolean; onCl
         {[true, false].map((v) => (
           <button key={String(v)} type="button" role="radio" aria-checked={resident === v} onClick={() => setResident(v)}
             className="press t-sub rounded-[9px] py-2 font-semibold"
-            style={resident === v ? { background: "var(--card)", boxShadow: "0 1px 3px rgba(0,0,0,.12)" } : { color: "var(--label-2)" }}>
+            style={resident === v ? { background: "var(--tint)", color: "var(--on-tint)", boxShadow: "0 1px 3px rgba(0,0,0,.12)" } : { color: "var(--label-2)" }}>
             {v ? t.onboarding.live : t.onboarding.visit}
           </button>
         ))}

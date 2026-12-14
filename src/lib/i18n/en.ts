@@ -26,6 +26,7 @@ const en = {
     today: "Today",
     tomorrow: "Tomorrow",
     official: "Official",
+    townHint: "Showing {town}. Live somewhere else? Tap the town above to change it.",
   },
   clubs: {
     title: "Clubs",

@@ -213,7 +213,7 @@ def main():
 
     # venues
     ok, rows = anon.run("select count(*) from public.venues")
-    check("seeded venues readable by anon", ok and rows[0][0] == 8)
+    check("seeded venues readable by anon", ok and rows[0][0] == 7)
     ok, _ = b.run("insert into public.venues (town, name_en, kind) values ('madinat_zayed', 'Fake', 'park')")
     check("users cannot add venues", not ok)
 

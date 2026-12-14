@@ -27,7 +27,7 @@ function Segmented<T extends string>({ value, options, onChange }: { value: T; o
       {options.map((o) => (
         <button key={o.v} type="button" role="radio" aria-checked={value === o.v} onClick={() => onChange(o.v)}
           className="press t-sub rounded-[9px] py-2 font-semibold"
-          style={value === o.v ? { background: "var(--card)", boxShadow: "0 1px 3px rgba(0,0,0,.12)" } : { color: "var(--label-2)" }}>
+          style={value === o.v ? { background: "var(--tint)", color: "var(--on-tint)", boxShadow: "0 1px 3px rgba(0,0,0,.12)" } : { color: "var(--label-2)" }}>
           {o.label}
         </button>
       ))}
