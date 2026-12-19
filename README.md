@@ -3,6 +3,9 @@
 **A year-round local layer for Al Dhafra's towns.** See what's on this week, join or list a club, and find verified public places to meet, in English and Arabic.
 Tatweer Hackathon Edition 2 · Track 2: Community · Madinat Zayed and Al Dhannah (Ruwais) first.
 
+
+**Try it:** [hayyna-nine.vercel.app](https://hayyna-nine.vercel.app)
+
 - **Browse with no account.** Sign in with one tap only to RSVP, join or list a club.
 - **Clubs come from real organisers.** List the game you already run, share the RSVP link in your WhatsApp group.
 - **Safe by design.** Public places only, approval before anything goes public, private RSVP lists, no ID or address collected.
@@ -123,7 +126,17 @@ The interface follows Apple's fluid-interface principles, translated for the web
 ## Privacy
 
 Nicknames only, no ID numbers, addresses or exact locations. RSVP lists are private. The repository holds code, seed data and anonymised counts only.
+## Existing solutions
 
+- **Official tourism and festival channels** list major events for visitors, not the weekly games, classes and groups residents run.
+- **General apps such as Meetup and Facebook Groups** are not built around Al Dhafra's towns, verified public venues or Arabic.
+- **Private WhatsApp groups** are where most local groups already live, but newcomers cannot find or join them.
+
+Hayyna's difference: one town-first list of what's on this week, in English and Arabic, at verified public places only, with moderator approval and private RSVP lists. It works alongside WhatsApp (share links, approved access to a club's group) rather than replacing it.
+
+## AI tools used
+
+- Claude (Anthropic): design review, drafting the app code, database rules and tests, documentation, and the demo video.
 ## Licence
 
 MIT
